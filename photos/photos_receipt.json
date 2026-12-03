@@ -1,0 +1,55 @@
+{
+ "slug": "yours-and-mine-coffee",
+ "biz": "Yours and Mine Coffee",
+ "matched_name": "Yours and Mine Coffee",
+ "matched_addr": "4112 Pennsylvania Ave, Kansas City, MO 64111",
+ "fid": "0x87c0ef00009156e9:0xa34ef180fb715ce3",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:41-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 257512,
+   "w": 900,
+   "h": 675,
+   "sha256": "22784a03fe2b50cf"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 64903,
+   "w": 900,
+   "h": 675,
+   "sha256": "ef1aa2a1142c7370"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 133031,
+   "w": 900,
+   "h": 675,
+   "sha256": "91f1a1d470c56c31"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 139907,
+   "w": 900,
+   "h": 675,
+   "sha256": "4e585871fb26ba3c"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 141315,
+   "w": 900,
+   "h": 675,
+   "sha256": "6590e9e2ec4f7af7"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 219094,
+   "w": 900,
+   "h": 675,
+   "sha256": "0253adc0161685db"
+  }
+ ],
+ "photos_available_on_listing": 10
+}

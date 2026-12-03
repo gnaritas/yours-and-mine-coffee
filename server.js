@@ -54,6 +54,7 @@ function serveStatic(p, res) {
 }
 
 http.createServer((req, res) => {
+  res.setHeader('x-robots-tag', 'noindex, nofollow');
   let p = decodeURIComponent(req.url.split("?")[0]).replace(/\/$/, "");
   if (p === "") p = "/";
   if (p === "/open" && (req.method === "GET" || req.method === "HEAD")) {
